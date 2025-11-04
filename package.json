@@ -1,0 +1,13 @@
+{
+  "name": "cypress-poc",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "cypress-xpath": "^2.0.1"
+  }
+}
